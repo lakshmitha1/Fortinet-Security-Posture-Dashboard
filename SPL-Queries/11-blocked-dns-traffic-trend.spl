@@ -1,0 +1,2 @@
+index=* vendor_product="Fortinet Firewall" srcip="192.168.0.120" action="blocked" service="DNS"
+| timechart span=5m count AS blocked_dns_requests

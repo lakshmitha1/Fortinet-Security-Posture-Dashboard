@@ -1,0 +1,2 @@
+index=* vendor_product="Fortinet Firewall" action="blocked"
+| stats count AS total_blocked_connections

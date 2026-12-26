@@ -1,0 +1,4 @@
+index=* vendor_product="Fortinet Firewall" action="blocked"
+| table _time srcip dstip srcport dstport proto service action policyid policytype
+| sort - _time
+| head 20

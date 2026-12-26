@@ -1,0 +1,2 @@
+index=* vendor_product="Fortinet Firewall" action="blocked" service="DNS"
+| stats count AS blocked_dns_events

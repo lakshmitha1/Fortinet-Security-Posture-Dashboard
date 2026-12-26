@@ -1,0 +1,2 @@
+index=* vendor_product="Fortinet Firewall" action="blocked"
+| stats dc(dstip) AS unique_destination_ips

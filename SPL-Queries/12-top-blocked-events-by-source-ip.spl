@@ -1,0 +1,8 @@
+index=* vendor_product="Fortinet Firewall" action="blocked"
+| stats count AS blocked_events
+        dc(dstip) AS unique_destinations
+        values(dstip) AS destination_ips
+        values(service) AS services
+  BY srcip
+| sort - blocked_events
+| head 10

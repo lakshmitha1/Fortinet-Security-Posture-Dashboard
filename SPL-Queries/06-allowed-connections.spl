@@ -1,0 +1,2 @@
+index=* vendor_product="Fortinet Firewall" action="allowed"
+| stats count AS allowed_connections
